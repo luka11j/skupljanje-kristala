@@ -1,0 +1,16 @@
+ORBITA MINI
+
+Raspakiraj ZIP. U Godotu 4 odaberi Import, pronađi project.godot
+i pokreni igru tipkom F5.
+
+Klikni Igraj. Kreći se strelicama. Skupi tri kristala i izbjegni
+crvenog drona. Pritisni Esc za pauzu i klikni Nastavi za povratak.
+
+U sceni Igra.tscn možeš mišem pomicati igrača i kristale.
+U skripti Igra.gd nalazi se sva logika igre.
+
+_physics_process pomiče igrača i drona.
+Kad igrač dodirne kristal, signal body_entered poziva pokupi.
+Funkcija pokupi uklanja kristal i dodaje jedan bod.
+Nakon tri boda igrač pobjeđuje. Dodir s dronom znači poraz.
+Izbornik radi i dok je igra pauzirana jer mu je Process Mode postavljen na Always.

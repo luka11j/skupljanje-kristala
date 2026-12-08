@@ -1,0 +1,19 @@
+ORBITA MINI
+
+Raspakiraj ZIP. U Godotu 4 odaberi Import, pronađi project.godot
+i pokreni igru tipkom F5.
+
+Klikni Igraj. Kreći se strelicama. Skupi tri kristala i izbjegni
+crvenog drona. Pritisni Esc za pauzu i klikni Nastavi za povratak.
+
+Svaka scena u mapi scenes ima istoimenu skriptu u mapi scripts.
+main – glavna scena, izbornik, pauza, brojanje kristala i kraj igre
+igrac – kretanje astronauta
+kristal – signal pokupljen i uklanjanje kristala
+dron – kretanje drona gore i dolje
+
+U sceni main.tscn nalaze se tri primjerka scene kristal.tscn.
+Pozadina je običan Sprite2D sa slikom assets/svemir.png.
+
+Grafika je izrađena za igru uz pomoć ChatGPT-a. Likovi i kristal
+nastali su iz mreža obojenih piksela, a pozadina je nacrtana kodom.
